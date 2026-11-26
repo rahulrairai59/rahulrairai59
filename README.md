@@ -2,7 +2,16 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=rahulrairai59&color=blueviolet&style=for-the-badge)
 
+
 ## 🚀 About Me
+
+<a href="https://certdirectory.io/profile/rahul-rai?utm_source=github&utm_medium=readme">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/rahul-rai.svg?style=card&theme=dark">
+    <img alt="Rahul Rai on CertDirectory" src="https://certdirectory.io/badge/rahul-rai.svg?style=card">
+  </picture>
+</a>
+
 
 - 🌱 I'm learning and looking for opportunity to contribute to **CNCF projects**
 - 👯 I'm looking to collaborate on **Kubernetes**, **Go**, and **Cloud Native** projects

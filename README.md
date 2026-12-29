@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated header -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Rahul+Rai+%F0%9F%91%8B;Cloud+Native+%26+Kubernetes+Engineer;CNCF+Open+Source+Contributor;Go+%C2%B7+Linux+%C2%B7+DevOps+Enthusiast)](https://github.com/rahulrairai59)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Hi%2C+I%27m+Rahul+Rai+%F0%9F%91%8B;Lead+Infrastructure+Engineer;Golden+Kubestronaut+%F0%9F%8F%86;CNCF+Open+Source+Contributor;Go+%C2%B7+Kubernetes+%C2%B7+Platform+Engineering)](https://github.com/rahulrairai59)
 
 **Turning complex infrastructure into reliable, automated platforms.**
 
@@ -16,7 +16,11 @@
 
 ## 🚀 About Me
 
-- 🔭 Contributing to **CNCF open source** — recent pull requests in **KEDA**, **k3s**, **Prometheus**, and **LangChain Go**
+I'm a **Lead Infrastructure Engineer** based in **Dallas, TX**, turning complex infrastructure into reliable, automated platforms.
+
+- 🏆 **Golden Kubestronaut** & **Kubestronaut** — passed every CNCF certification exam plus **LFCS**
+- 🔭 Contributing to CNCF open source — merged PRs in **KEDA**, **k3s**, and **Prometheus**
+- 🐛 Latest upstream work: fixing a **query-string API key leak** in KEDA's `metrics-api` scaler ([#8555](https://github.com/kedacore/keda/issues/8555)) and an **OpenMetrics `UNIT` metadata leak** in Prometheus ([#21062](https://github.com/prometheus/prometheus/issues/21062))
 - 🌱 Deepening my expertise in **Kubernetes**, **Go**, **platform engineering**, and **observability**
 - 👯 Open to collaborating on **Kubernetes**, **Go**, and **cloud-native** projects
 - 💬 Ask me about **Linux**, **KVM**, **VMware**, **Apache CloudStack**, **GitHub Actions**, **Ansible**, **Puppet**, **Go**, **Kubernetes**, **DevOps**, and **Cloud Native** technologies
@@ -34,6 +38,70 @@
 
 ---
 
+## 🏆 Certifications
+
+<div align="center">
+
+**🎖️ Titles**
+
+[![Golden Kubestronaut](https://img.shields.io/badge/Golden_Kubestronaut-F5B301?style=for-the-badge&logo=credly&logoColor=black)](https://www.credly.com/badges/752bd090-8fc5-43ce-9b64-abffc2342145)
+[![Kubestronaut](https://img.shields.io/badge/Kubestronaut-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://www.credly.com/badges/eab1e710-d3b8-4c63-985d-9d6d6e9979e2)
+
+**☸️ Kubernetes**
+
+[![CKAD](https://img.shields.io/badge/CKAD-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://www.credly.com/badges/986a0c49-9a48-4f24-a2be-7034537592b0)
+[![CKS](https://img.shields.io/badge/CKS-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://www.credly.com/badges/87457dbb-bfda-4f82-94b1-0820032967e1)
+[![KCNA](https://img.shields.io/badge/KCNA-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://www.credly.com/badges/93551289-b926-485d-b817-c53d1311c0b5)
+[![KCSA](https://img.shields.io/badge/KCSA-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://www.credly.com/badges/19ddd346-0cf2-4217-b70f-c27f3ad20e4e)
+
+**🏗️ Platform Engineering & GitOps**
+
+[![CNPE](https://img.shields.io/badge/CNPE-7B42BC?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/badges/6b2d311e-2471-4dc2-9be9-3a73fb8b211e)
+[![CNPA](https://img.shields.io/badge/CNPA-7B42BC?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/badges/b7eb52a0-e2de-497d-9155-42bf531482e2)
+[![CGOA](https://img.shields.io/badge/CGOA-7B42BC?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/badges/4ca06684-a99b-4868-8128-063e53db7de3)
+[![CAPA](https://img.shields.io/badge/CAPA-7B42BC?style=for-the-badge&logo=argo&logoColor=white)](https://www.credly.com/badges/3aa3b24a-2c16-456a-a63a-16499e0ad05f)
+[![CBA](https://img.shields.io/badge/CBA-7B42BC?style=for-the-badge&logo=backstage&logoColor=white)](https://www.credly.com/badges/b028aae2-4c64-4cac-a559-29be739ec6bb)
+
+**🛡️ Networking, Policy & Security**
+
+[![CCA](https://img.shields.io/badge/CCA-0F766E?style=for-the-badge&logo=cilium&logoColor=white)](https://www.credly.com/badges/a5c6199c-c4f0-47f4-b6f1-56687d7c6c49)
+[![ICA](https://img.shields.io/badge/ICA-0F766E?style=for-the-badge&logo=istio&logoColor=white)](https://www.credly.com/badges/fe2c2875-388d-4fbc-a0a4-c939e9b09fee)
+[![KCA](https://img.shields.io/badge/KCA-0F766E?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/badges/a1c211db-c175-4b80-adfe-566721cbee12)
+
+**📈 Observability & Linux**
+
+[![PCA](https://img.shields.io/badge/PCA-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)](https://www.credly.com/badges/b6dce116-117b-4c32-a96f-dff38212bc27)
+[![OTCA](https://img.shields.io/badge/OTCA-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white)](https://www.credly.com/badges/bb89c5b1-f106-43f1-8b37-50a397cc3cde)
+[![LFCS](https://img.shields.io/badge/LFCS-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.credly.com/badges/bda648f9-f8ef-49ec-ae2d-d785b8341286)
+
+<sub>15 active certifications · <a href="https://certdirectory.io/profile/rahul-rai">verify every credential on CertDirectory →</a></sub>
+
+</div>
+
+---
+
+## 🌟 Open Source Contributions
+
+### ✅ Merged
+
+| 🧩 Project | Contribution |
+| :--- | :--- |
+| [**KEDA**](https://github.com/kedacore/keda) · CNCF | Bumped `circl` to v1.6.1 to fix CVE-2025-8556 ([#7394](https://github.com/kedacore/keda/pull/7394)), made the `golangci-lint` check lazy so unrelated targets stop failing ([#7396](https://github.com/kedacore/keda/pull/7396)), and fixed filename typos in `pkg/util` ([#7408](https://github.com/kedacore/keda/pull/7408)) |
+| [**k3s**](https://github.com/k3s-io/k3s) · CNCF | Security fix: bumped `docker/docker` to v25.0.13 for CVE-2025-54410 ([#13473](https://github.com/k3s-io/k3s/pull/13473)) |
+| [**Prometheus**](https://github.com/prometheus/prometheus) · CNCF | Build fix: updated `react-router` to v7.12.0 for CVE-2026-21884 ([#17854](https://github.com/prometheus/prometheus/pull/17854)) |
+
+### 🔍 Open / In Review
+
+| 🧩 Project | Contribution |
+| :--- | :--- |
+| [**KEDA**](https://github.com/kedacore/keda) · CNCF | Reported **query-string API key exposure** in the `metrics-api` scaler's logs and Events ([#8555](https://github.com/kedacore/keda/issues/8555)) and opened the fix ([#8562](https://github.com/kedacore/keda/pull/8562)) |
+| [**Prometheus**](https://github.com/prometheus/prometheus) · CNCF | Opened fix for **OpenMetrics `UNIT` metadata leaking** into subsequent metric families ([issue #21062](https://github.com/prometheus/prometheus/issues/21062) · [PR #21063](https://github.com/prometheus/prometheus/pull/21063)) |
+| [**dc-lab-sim**](https://github.com/Seanbo5386/dc-lab-sim) | Opened fix so terminal tab completion appends `/` to directory paths ([issue #95](https://github.com/Seanbo5386/dc-lab-sim/issues/95) · [PR #96](https://github.com/Seanbo5386/dc-lab-sim/pull/96)) |
+
+**Also filed:** [k3s #15229](https://github.com/k3s-io/k3s/issues/15229) (advisory AI-assisted PR review) · [OpenRiti #5927](https://github.com/openriti-platform/openriti/issues/5927) (remote-access docs)
+
+---
+
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -41,10 +109,19 @@
 **☁️ Cloud Native & Orchestration**
 
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![KEDA](https://img.shields.io/badge/KEDA-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![KEDA](https://img.shields.io/badge/KEDA-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
+![Cilium](https://img.shields.io/badge/Cilium-F8C517?style=for-the-badge&logo=cilium&logoColor=black)
+![Istio](https://img.shields.io/badge/Istio-466BB0?style=for-the-badge&logo=istio&logoColor=white)
+![Kyverno](https://img.shields.io/badge/Kyverno-326CE5?style=for-the-badge&logoColor=white)
+![Backstage](https://img.shields.io/badge/Backstage-9BF0E1?style=for-the-badge&logo=backstage&logoColor=black)
+
+**📈 Observability**
+
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white)
 
 **💻 Languages**
 
@@ -58,6 +135,7 @@
 ![KVM](https://img.shields.io/badge/KVM-FF6600?style=for-the-badge&logo=qemu&logoColor=white)
 ![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
 ![Apache CloudStack](https://img.shields.io/badge/Apache_CloudStack-FF6600?style=for-the-badge&logo=apachecloudstack&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 
 **⚙️ DevOps & Automation**
 
@@ -67,18 +145,6 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
-
----
-
-## 🌟 Open Source Contributions
-
-| 🧩 Project | Contribution |
-| :--- | :--- |
-| [**KEDA**](https://github.com/kedacore/keda) · CNCF | Preserve `=` characters in map scaler parameters ([#8540](https://github.com/kedacore/keda/pull/8540)), CI lint/validation improvements ([#7410](https://github.com/kedacore/keda/pull/7410), [#7396](https://github.com/kedacore/keda/pull/7396)), and dependency CVE fixes |
-| [**k3s**](https://github.com/k3s-io/k3s) · CNCF | Security fix: updated `docker/docker` to v25.0.13 for CVE-2025-54410 ([#13473](https://github.com/k3s-io/k3s/pull/13473)) |
-| [**Prometheus**](https://github.com/prometheus/prometheus) · CNCF | Build dependency security update for `react-router` ([#17854](https://github.com/prometheus/prometheus/pull/17854)) |
-| [**LangChain Go**](https://github.com/tmc/langchaingo) | Fixed HIGH-severity Go module CVEs in `go.mod` ([#1467](https://github.com/tmc/langchaingo/pull/1467)) |
-| [**DevStats**](https://github.com/cncf/devstatscode) · CNCF | Bumped `golang.org/x/oauth2` to v0.20.0 to address a HIGH-severity CVE ([#35](https://github.com/cncf/devstatscode/pull/35)) |
 
 ---
 
@@ -106,6 +172,8 @@ Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/rahulrairai59) 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahulrairai59)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahul.cncf@gmail.com)
+[![CertDirectory](https://img.shields.io/badge/CertDirectory-Verified_Credentials-326CE5?style=for-the-badge&logo=credly&logoColor=white)](https://certdirectory.io/profile/rahul-rai)
+[![CNCF ContribCard](https://img.shields.io/badge/CNCF-ContribCard-326CE5?style=for-the-badge&logo=cncf&logoColor=white)](https://contribcard.cncf.io/rahulrairai59)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahulrairai59)
 
 ⭐️ Thanks for stopping by — happy building!

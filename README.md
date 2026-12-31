@@ -28,47 +28,17 @@ I'm a **Lead Infrastructure Engineer** based in **Dallas, TX**, focused on Kuber
 ## 🏆 Certifications
 
 <div align="center">
-
-**🎖️ Titles**
-
-[![Golden Kubestronaut](https://img.shields.io/badge/Golden_Kubestronaut-F5B301?style=for-the-badge&logo=credly&logoColor=black)](https://www.credly.com/badges/752bd090-8fc5-43ce-9b64-abffc2342145)
-[![Kubestronaut](https://img.shields.io/badge/Kubestronaut-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://www.credly.com/badges/eab1e710-d3b8-4c63-985d-9d6d6e9979e2)
-
-**☸️ Kubernetes**
-
-[![CKAD](https://img.shields.io/badge/CKAD-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://www.credly.com/badges/986a0c49-9a48-4f24-a2be-7034537592b0)
-[![CKS](https://img.shields.io/badge/CKS-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://www.credly.com/badges/87457dbb-bfda-4f82-94b1-0820032967e1)
-[![KCNA](https://img.shields.io/badge/KCNA-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://www.credly.com/badges/93551289-b926-485d-b817-c53d1311c0b5)
-[![KCSA](https://img.shields.io/badge/KCSA-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://www.credly.com/badges/19ddd346-0cf2-4217-b70f-c27f3ad20e4e)
-
-**🏗️ Platform Engineering & GitOps**
-
-[![CNPE](https://img.shields.io/badge/CNPE-7B42BC?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/badges/6b2d311e-2471-4dc2-9be9-3a73fb8b211e)
-[![CNPA](https://img.shields.io/badge/CNPA-7B42BC?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/badges/b7eb52a0-e2de-497d-9155-42bf531482e2)
-[![CGOA](https://img.shields.io/badge/CGOA-7B42BC?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/badges/4ca06684-a99b-4868-8128-063e53db7de3)
-[![CAPA](https://img.shields.io/badge/CAPA-7B42BC?style=for-the-badge&logo=argo&logoColor=white)](https://www.credly.com/badges/3aa3b24a-2c16-456a-a63a-16499e0ad05f)
-[![CBA](https://img.shields.io/badge/CBA-7B42BC?style=for-the-badge&logo=backstage&logoColor=white)](https://www.credly.com/badges/b028aae2-4c64-4cac-a559-29be739ec6bb)
-
-**🛡️ Networking, Policy & Security**
-
-[![CCA](https://img.shields.io/badge/CCA-0F766E?style=for-the-badge&logo=cilium&logoColor=white)](https://www.credly.com/badges/a5c6199c-c4f0-47f4-b6f1-56687d7c6c49)
-[![ICA](https://img.shields.io/badge/ICA-0F766E?style=for-the-badge&logo=istio&logoColor=white)](https://www.credly.com/badges/fe2c2875-388d-4fbc-a0a4-c939e9b09fee)
-[![KCA](https://img.shields.io/badge/KCA-0F766E?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/badges/a1c211db-c175-4b80-adfe-566721cbee12)
-
-**📈 Observability & Linux**
-
-[![PCA](https://img.shields.io/badge/PCA-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)](https://www.credly.com/badges/b6dce116-117b-4c32-a96f-dff38212bc27)
-[![OTCA](https://img.shields.io/badge/OTCA-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white)](https://www.credly.com/badges/bb89c5b1-f106-43f1-8b37-50a397cc3cde)
-[![LFCS](https://img.shields.io/badge/LFCS-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.credly.com/badges/bda648f9-f8ef-49ec-ae2d-d785b8341286)
-
-**📚 Foundations**
-
-[![LFS158](https://img.shields.io/badge/LFS158-Introduction_to_Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://www.credly.com/badges/c5dbe504-0745-429f-a6a4-533ab477d36e)
-[![LFS146](https://img.shields.io/badge/LFS146-Introduction_to_Cilium-F8C517?style=for-the-badge&logo=cilium&logoColor=black)](https://www.credly.com/badges/96af40f3-7fcc-4989-a64b-160aa6be5710)
+  <a href="https://certdirectory.io/profile/rahul-rai?utm_source=github&utm_medium=readme">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/rahul-rai.svg?style=card&theme=dark">
+      <img alt="Rahul Rai on CertDirectory — 20 active credentials" src="https://certdirectory.io/badge/rahul-rai.svg?style=card">
+    </picture>
+  </a>
 
 <sub>20 active credentials · 21 total · 13 earned in 2026 · <a href="https://certdirectory.io/profile/rahul-rai">verify every credential on CertDirectory →</a></sub>
-
 </div>
+
+---
 
 ## 🌟 Open Source Contributions
 

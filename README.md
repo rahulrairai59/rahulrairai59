@@ -88,6 +88,8 @@ I'm a **Lead Infrastructure Engineer** based in **Dallas, TX**, focused on Kuber
 
 ⭐️ Thanks for stopping by. Happy building!
 
+[![Profile Views](https://komarev.com/ghpvc/?username=rahulrairai59&color=326CE5&style=for-the-badge&label=Profile%20Views)](https://github.com/rahulrairai59)
+
 </div>
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:326CE5,100:58A6FF&height=120&section=footer)

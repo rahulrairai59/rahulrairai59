@@ -86,7 +86,7 @@ I'm a **Lead Infrastructure Engineer** based in **Dallas, TX**, turning complex 
 
 ## 🌟 Open Source Contributions
 
-**17 pull requests · 5 merged · 5 issues filed** — across KEDA, k3s, Prometheus, langchaingo, DevStats, OpenRiti, and dc-lab-sim.
+**5 merged · 3 open · 5 issues filed** — across KEDA, k3s, Prometheus, dc-lab-sim, and OpenRiti.
 
 ### ✅ Merged
 
@@ -105,20 +105,6 @@ I'm a **Lead Infrastructure Engineer** based in **Dallas, TX**, turning complex 
 | [**KEDA**](https://github.com/kedacore/keda) · CNCF | [#8562](https://github.com/kedacore/keda/pull/8562) | [#8555](https://github.com/kedacore/keda/issues/8555) | Reported and fixed **query-string API key exposure** in the `metrics-api` scaler's logs and Events |
 | [**Prometheus**](https://github.com/prometheus/prometheus) · CNCF | [#21063](https://github.com/prometheus/prometheus/pull/21063) | [#21062](https://github.com/prometheus/prometheus/issues/21062) | Fix for **OpenMetrics `UNIT` metadata leaking** into subsequent metric families |
 | [**dc-lab-sim**](https://github.com/Seanbo5386/dc-lab-sim) | [#96](https://github.com/Seanbo5386/dc-lab-sim/pull/96) | [#95](https://github.com/Seanbo5386/dc-lab-sim/issues/95) | Fix so terminal tab completion appends `/` to directory paths |
-
-### 🚫 Closed Without Merge
-
-| 🧩 Project | PR | Contribution | Note |
-| :--- | :--- | :--- | :--- |
-| [**KEDA**](https://github.com/kedacore/keda) · CNCF | [#8540](https://github.com/kedacore/keda/pull/8540) | Scalers: preserve `=` characters in map parameter values | Closed — PR opened before assignment |
-| [**KEDA**](https://github.com/kedacore/keda) · CNCF | [#7410](https://github.com/kedacore/keda/pull/7410) | Added PR checkbox format validation to CI workflow | Closed without merge |
-| [**KEDA**](https://github.com/kedacore/keda) · CNCF | [#7409](https://github.com/kedacore/keda/pull/7409) | Validation for empty credentials in Azure `ChainedTokenCredential` | Auto-closed for inactivity |
-| [**KEDA**](https://github.com/kedacore/keda) · CNCF | [#7395](https://github.com/kedacore/keda/pull/7395) | Earlier attempt at lazy `golangci-lint` check (same change as [#7396](https://github.com/kedacore/keda/pull/7396)) | Closed without merge |
-| [**KEDA**](https://github.com/kedacore/keda) · CNCF | [#7393](https://github.com/kedacore/keda/pull/7393) | Earlier attempt at `circl` bump for CVE-2025-8556 (same change as [#7394](https://github.com/kedacore/keda/pull/7394)) | Closed without merge |
-| [**KEDA**](https://github.com/kedacore/keda) · CNCF | [#7392](https://github.com/kedacore/keda/pull/7392) | Earlier attempt at `circl` bump for CVE-2025-8556 (same change as [#7394](https://github.com/kedacore/keda/pull/7394)) | Closed without merge |
-| [**Prometheus**](https://github.com/prometheus/prometheus) · CNCF | [#17853](https://github.com/prometheus/prometheus/pull/17853) | Earlier attempt at `react-router` bump for CVE-2026-21884 (same change as [#17854](https://github.com/prometheus/prometheus/pull/17854)) | Closed without merge |
-| [**langchaingo**](https://github.com/tmc/langchaingo) | [#1467](https://github.com/tmc/langchaingo/pull/1467) | `go.mod` updates for CVE-2025-67818, CVE-2025-47914, and others | Closed without merge |
-| [**DevStats**](https://github.com/cncf/devstatscode) · CNCF | [#35](https://github.com/cncf/devstatscode/pull/35) | Bumped `oauth2` to v0.20.0 for CVE-2025-22868 | Closed without merge |
 
 ### 🐛 Issues Filed
 

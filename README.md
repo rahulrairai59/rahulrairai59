@@ -86,35 +86,23 @@ I'm a **Lead Infrastructure Engineer** based in **Dallas, TX**, turning complex 
 
 ## 🌟 Open Source Contributions
 
-**5 merged · 3 open · 5 issues filed** — across KEDA, k3s, Prometheus, dc-lab-sim, and OpenRiti.
+**8 pull requests (5 merged) · 5 issues filed** — across KEDA, k3s, Prometheus, dc-lab-sim, and OpenRiti.
 
-### ✅ Merged
-
-| 🧩 Project | PR | Contribution |
-| :--- | :--- | :--- |
-| [**Prometheus**](https://github.com/prometheus/prometheus) · CNCF | [#17854](https://github.com/prometheus/prometheus/pull/17854) | Build fix: updated `react-router` to v7.12.0 for CVE-2026-21884 |
-| [**k3s**](https://github.com/k3s-io/k3s) · CNCF | [#13473](https://github.com/k3s-io/k3s/pull/13473) | Security fix: bumped `docker/docker` to v25.0.13 for CVE-2025-54410 |
-| [**KEDA**](https://github.com/kedacore/keda) · CNCF | [#7408](https://github.com/kedacore/keda/pull/7408) | Fixed filename typos in `pkg/util` |
-| [**KEDA**](https://github.com/kedacore/keda) · CNCF | [#7396](https://github.com/kedacore/keda/pull/7396) | Made the `golangci-lint` check lazy so unrelated targets stop failing |
-| [**KEDA**](https://github.com/kedacore/keda) · CNCF | [#7394](https://github.com/kedacore/keda/pull/7394) | Bumped `circl` to v1.6.1 to fix CVE-2025-8556 |
-
-### 🔍 Open / In Review
-
-| 🧩 Project | PR | Issue | Contribution |
-| :--- | :--- | :--- | :--- |
-| [**KEDA**](https://github.com/kedacore/keda) · CNCF | [#8562](https://github.com/kedacore/keda/pull/8562) | [#8555](https://github.com/kedacore/keda/issues/8555) | Reported and fixed **query-string API key exposure** in the `metrics-api` scaler's logs and Events |
-| [**Prometheus**](https://github.com/prometheus/prometheus) · CNCF | [#21063](https://github.com/prometheus/prometheus/pull/21063) | [#21062](https://github.com/prometheus/prometheus/issues/21062) | Fix for **OpenMetrics `UNIT` metadata leaking** into subsequent metric families |
-| [**dc-lab-sim**](https://github.com/Seanbo5386/dc-lab-sim) | [#96](https://github.com/Seanbo5386/dc-lab-sim/pull/96) | [#95](https://github.com/Seanbo5386/dc-lab-sim/issues/95) | Fix so terminal tab completion appends `/` to directory paths |
-
-### 🐛 Issues Filed
-
-| 🧩 Project | Issue | Summary | Status |
-| :--- | :--- | :--- | :--- |
-| [**KEDA**](https://github.com/kedacore/keda) · CNCF | [#8555](https://github.com/kedacore/keda/issues/8555) | `metrics-api`: query-parameter API key exposed in operator logs and Events when a request fails | Open |
-| [**Prometheus**](https://github.com/prometheus/prometheus) · CNCF | [#21062](https://github.com/prometheus/prometheus/issues/21062) | `textparse`: OpenMetrics `UNIT` leaks into subsequent metric families | Open |
-| [**dc-lab-sim**](https://github.com/Seanbo5386/dc-lab-sim) | [#95](https://github.com/Seanbo5386/dc-lab-sim/issues/95) | Tab completion appends a space instead of `/` to directory paths | Open |
-| [**k3s**](https://github.com/k3s-io/k3s) · CNCF | [#15229](https://github.com/k3s-io/k3s/issues/15229) | Feature request: enable CodeRabbit for advisory AI-assisted PR review | Open |
-| [**OpenRiti**](https://github.com/openriti-platform/openriti) | [#5927](https://github.com/openriti-platform/openriti/issues/5927) | Docs: add steps to access an OpenRiti installation from another machine | Open |
+| 🧩 Project | Type | Link | Contribution | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| [**KEDA**](https://github.com/kedacore/keda) · CNCF | PR | [#8562](https://github.com/kedacore/keda/pull/8562) | Metrics API Scaler: strip query string from HTTP request errors | Open |
+| [**KEDA**](https://github.com/kedacore/keda) · CNCF | Issue | [#8555](https://github.com/kedacore/keda/issues/8555) | `metrics-api`: query-parameter API key exposed in operator logs and Events when a request fails | Open |
+| [**Prometheus**](https://github.com/prometheus/prometheus) · CNCF | PR | [#21063](https://github.com/prometheus/prometheus/pull/21063) | `textparse`: reset OpenMetrics `UNIT` for each metric family | Open |
+| [**Prometheus**](https://github.com/prometheus/prometheus) · CNCF | Issue | [#21062](https://github.com/prometheus/prometheus/issues/21062) | `textparse`: OpenMetrics `UNIT` leaks into subsequent metric families | Open |
+| [**k3s**](https://github.com/k3s-io/k3s) · CNCF | Issue | [#15229](https://github.com/k3s-io/k3s/issues/15229) | Feature request: enable CodeRabbit for advisory AI-assisted PR review | Open |
+| [**dc-lab-sim**](https://github.com/Seanbo5386/dc-lab-sim) | PR | [#96](https://github.com/Seanbo5386/dc-lab-sim/pull/96) | Fix: terminal tab completion appends `/` to directory paths | Open |
+| [**dc-lab-sim**](https://github.com/Seanbo5386/dc-lab-sim) | Issue | [#95](https://github.com/Seanbo5386/dc-lab-sim/issues/95) | Tab completion appends a space instead of `/` to directory paths | Open |
+| [**OpenRiti**](https://github.com/openriti-platform/openriti) | Issue | [#5927](https://github.com/openriti-platform/openriti/issues/5927) | Docs: add steps to access an OpenRiti installation from another machine | Open |
+| [**Prometheus**](https://github.com/prometheus/prometheus) · CNCF | PR | [#17854](https://github.com/prometheus/prometheus/pull/17854) | Build fix: updated `react-router` to v7.12.0 for CVE-2026-21884 | Merged |
+| [**KEDA**](https://github.com/kedacore/keda) · CNCF | PR | [#7408](https://github.com/kedacore/keda/pull/7408) | Fixed filename typos in `pkg/util` | Merged |
+| [**k3s**](https://github.com/k3s-io/k3s) · CNCF | PR | [#13473](https://github.com/k3s-io/k3s/pull/13473) | Security fix: bumped `docker/docker` to v25.0.13 for CVE-2025-54410 | Merged |
+| [**KEDA**](https://github.com/kedacore/keda) · CNCF | PR | [#7396](https://github.com/kedacore/keda/pull/7396) | Made the `golangci-lint` check lazy so unrelated targets stop failing | Merged |
+| [**KEDA**](https://github.com/kedacore/keda) · CNCF | PR | [#7394](https://github.com/kedacore/keda/pull/7394) | Bumped `circl` to v1.6.1 to fix CVE-2025-8556 | Merged |
 
 ---
 

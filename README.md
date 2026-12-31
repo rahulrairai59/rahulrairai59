@@ -1,9 +1,9 @@
 <div align="center">
 
 <!-- Animated header -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Hi%2C+I%27m+Rahul+Rai;Lead+Infrastructure+Engineer;Golden+Kubestronaut;CNCF+Contributor;Go+%C2%B7+Kubernetes+%C2%B7+Platform+Engineering)](https://github.com/rahulrairai59)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Hi%2C+I%27m+Rahul+Rai+%F0%9F%91%8B;Lead+Infrastructure+Engineer;Golden+Kubestronaut+%F0%9F%8F%86;CNCF+Open+Source+Contributor;Go+%C2%B7+Kubernetes+%C2%B7+Platform+Engineering)](https://github.com/rahulrairai59)
 
-Kubernetes, Go, and platform engineering.
+**Turning complex infrastructure into reliable, automated platforms.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahulrairai59)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahul.cncf@gmail.com)
@@ -14,34 +14,35 @@ Kubernetes, Go, and platform engineering.
 
 ---
 
-## About
+## 👋 About Me
 
-I'm a Lead Infrastructure Engineer based in Dallas, TX. I work mostly with Kubernetes, Go, and platform engineering, and I contribute to CNCF projects when I find something worth fixing.
+I'm a **Lead Infrastructure Engineer** based in **Dallas, TX**, focused on Kubernetes, Go, and platform engineering.
 
-I'm a Golden Kubestronaut with 20 active credentials, 13 of them earned in 2026. Upstream, I've had fixes merged in KEDA, k3s, and Prometheus. The table below lists every PR and issue I've opened, including a couple of bug reports that are still under review.
-
-Ask me about Linux, KVM, VMware, Apache CloudStack, GitHub Actions, Ansible, Puppet, Go, or Kubernetes.
+- 🏆 **Golden Kubestronaut** & **Kubestronaut**: 13 new certifications in 2026, 20 active credentials
+- 🔭 **CNCF open-source contributor**: fixes merged in **KEDA**, **k3s**, and **Prometheus** (see [Open Source Contributions](#-open-source-contributions))
+- 🌱 **Focus**: Kubernetes, Go, platform engineering, observability, and AI agents
+- 💬 **Ask me about**: Linux, KVM, VMware, Apache CloudStack, GitHub Actions, Ansible, Puppet, Go, and Kubernetes
 
 ---
 
-## Certifications
+## 🏆 Certifications
 
 <div align="center">
   <a href="https://certdirectory.io/profile/rahul-rai?utm_source=github&utm_medium=readme">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/rahul-rai.svg?style=card&theme=dark">
-      <img alt="Rahul Rai on CertDirectory" src="https://certdirectory.io/badge/rahul-rai.svg?style=card">
+      <img alt="Rahul Rai on CertDirectory: 20 active credentials" src="https://certdirectory.io/badge/rahul-rai.svg?style=card">
     </picture>
   </a>
 
-<sub>20 active credentials, 21 total, 13 earned in 2026. <a href="https://certdirectory.io/profile/rahul-rai">Verify them on CertDirectory</a>.</sub>
+<sub>20 active credentials · 21 total · 13 earned in 2026 · <a href="https://certdirectory.io/profile/rahul-rai">verify every credential on CertDirectory →</a></sub>
 </div>
 
 ---
 
-## Open source
+## 🌟 Open Source Contributions
 
-I've opened 8 pull requests (5 merged) and 5 issues in KEDA, k3s, Prometheus, OpenRiti, and dc-lab-sim.
+**8 pull requests (5 merged) · 5 issues filed** across CNCF projects KEDA, k3s, Prometheus, and OpenRiti, plus dc-lab-sim.
 
 | Project | Ref | Contribution | Status |
 | :--- | :--- | :--- | :--- |
@@ -61,19 +62,19 @@ I've opened 8 pull requests (5 merged) and 5 issues in KEDA, k3s, Prometheus, Op
 
 ---
 
-## Tech stack
+## 🛠️ Tech Stack
 
 | Area | Tools |
 | :--- | :--- |
-| Cloud native & orchestration | Kubernetes · KEDA · Helm · Docker · Argo CD · Cilium · Istio · Kyverno · Backstage |
-| Observability | Prometheus · OpenTelemetry |
-| Languages | Go · Bash · YAML |
-| Infrastructure & virtualization | Linux · KVM · VMware · Apache CloudStack · Terraform |
-| DevOps & automation | GitHub Actions · Ansible · Puppet · Git |
+| ☁️ Cloud Native & Orchestration | Kubernetes · KEDA · Helm · Docker · Argo CD · Cilium · Istio · Kyverno · Backstage |
+| 📈 Observability | Prometheus · OpenTelemetry |
+| 💻 Languages | Go · Bash · YAML |
+| 🖥️ Infrastructure & Virtualization | Linux · KVM · VMware · Apache CloudStack · Terraform |
+| ⚙️ DevOps & Automation | GitHub Actions · Ansible · Puppet · Git |
 
 ---
 
-## GitHub stats
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -85,7 +86,7 @@ I've opened 8 pull requests (5 merged) and 5 issues in KEDA, k3s, Prometheus, Op
 
 <div align="center">
 
-Thanks for stopping by.
+⭐️ Thanks for stopping by. Happy building!
 
 </div>
 

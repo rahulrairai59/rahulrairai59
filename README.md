@@ -18,9 +18,8 @@
 
 I'm a **Lead Infrastructure Engineer** based in **Dallas, TX**, turning complex infrastructure into reliable, automated platforms.
 
-- 🏆 **Golden Kubestronaut** & **Kubestronaut** — passed every CNCF certification exam plus **LFCS**
-- 🔭 Contributing to CNCF open source — merged PRs in **KEDA**, **k3s**, and **Prometheus**
-- 🐛 Latest upstream work: fixing a **query-string API key leak** in KEDA's `metrics-api` scaler ([#8555](https://github.com/kedacore/keda/issues/8555)) and an **OpenMetrics `UNIT` metadata leak** in Prometheus ([#21062](https://github.com/prometheus/prometheus/issues/21062))
+- 🏆 **Golden Kubestronaut** & **Kubestronaut** — 13 new certifications in 2026, 20 active credentials
+- 🔭 Contributing to CNCF open source — **KEDA**, **k3s**, and **Prometheus** (all PRs in the [Open Source Contributions](#-open-source-contributions) tables below)
 - 🌱 Deepening my expertise in **Kubernetes**, **Go**, **platform engineering**, and **observability**
 - 👯 Open to collaborating on **Kubernetes**, **Go**, and **cloud-native** projects
 - 💬 Ask me about **Linux**, **KVM**, **VMware**, **Apache CloudStack**, **GitHub Actions**, **Ansible**, **Puppet**, **Go**, **Kubernetes**, **DevOps**, and **Cloud Native** technologies
@@ -74,7 +73,12 @@ I'm a **Lead Infrastructure Engineer** based in **Dallas, TX**, turning complex 
 [![OTCA](https://img.shields.io/badge/OTCA-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white)](https://www.credly.com/badges/bb89c5b1-f106-43f1-8b37-50a397cc3cde)
 [![LFCS](https://img.shields.io/badge/LFCS-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.credly.com/badges/bda648f9-f8ef-49ec-ae2d-d785b8341286)
 
-<sub>15 active certifications · <a href="https://certdirectory.io/profile/rahul-rai">verify every credential on CertDirectory →</a></sub>
+**📚 Foundations**
+
+[![LFS158](https://img.shields.io/badge/LFS158-Introduction_to_Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://www.credly.com/badges/c5dbe504-0745-429f-a6a4-533ab477d36e)
+[![LFS146](https://img.shields.io/badge/LFS146-Introduction_to_Cilium-F8C517?style=for-the-badge&logo=cilium&logoColor=black)](https://www.credly.com/badges/96af40f3-7fcc-4989-a64b-160aa6be5710)
+
+<sub>20 active credentials · 21 total · 13 earned in 2026 · <a href="https://certdirectory.io/profile/rahul-rai">verify every credential on CertDirectory →</a></sub>
 
 </div>
 
@@ -82,23 +86,49 @@ I'm a **Lead Infrastructure Engineer** based in **Dallas, TX**, turning complex 
 
 ## 🌟 Open Source Contributions
 
+**17 pull requests · 5 merged · 5 issues filed** — across KEDA, k3s, Prometheus, langchaingo, DevStats, OpenRiti, and dc-lab-sim.
+
 ### ✅ Merged
 
-| 🧩 Project | Contribution |
-| :--- | :--- |
-| [**KEDA**](https://github.com/kedacore/keda) · CNCF | Bumped `circl` to v1.6.1 to fix CVE-2025-8556 ([#7394](https://github.com/kedacore/keda/pull/7394)), made the `golangci-lint` check lazy so unrelated targets stop failing ([#7396](https://github.com/kedacore/keda/pull/7396)), and fixed filename typos in `pkg/util` ([#7408](https://github.com/kedacore/keda/pull/7408)) |
-| [**k3s**](https://github.com/k3s-io/k3s) · CNCF | Security fix: bumped `docker/docker` to v25.0.13 for CVE-2025-54410 ([#13473](https://github.com/k3s-io/k3s/pull/13473)) |
-| [**Prometheus**](https://github.com/prometheus/prometheus) · CNCF | Build fix: updated `react-router` to v7.12.0 for CVE-2026-21884 ([#17854](https://github.com/prometheus/prometheus/pull/17854)) |
+| 🧩 Project | PR | Contribution |
+| :--- | :--- | :--- |
+| [**Prometheus**](https://github.com/prometheus/prometheus) · CNCF | [#17854](https://github.com/prometheus/prometheus/pull/17854) | Build fix: updated `react-router` to v7.12.0 for CVE-2026-21884 |
+| [**k3s**](https://github.com/k3s-io/k3s) · CNCF | [#13473](https://github.com/k3s-io/k3s/pull/13473) | Security fix: bumped `docker/docker` to v25.0.13 for CVE-2025-54410 |
+| [**KEDA**](https://github.com/kedacore/keda) · CNCF | [#7408](https://github.com/kedacore/keda/pull/7408) | Fixed filename typos in `pkg/util` |
+| [**KEDA**](https://github.com/kedacore/keda) · CNCF | [#7396](https://github.com/kedacore/keda/pull/7396) | Made the `golangci-lint` check lazy so unrelated targets stop failing |
+| [**KEDA**](https://github.com/kedacore/keda) · CNCF | [#7394](https://github.com/kedacore/keda/pull/7394) | Bumped `circl` to v1.6.1 to fix CVE-2025-8556 |
 
 ### 🔍 Open / In Review
 
-| 🧩 Project | Contribution |
-| :--- | :--- |
-| [**KEDA**](https://github.com/kedacore/keda) · CNCF | Reported **query-string API key exposure** in the `metrics-api` scaler's logs and Events ([#8555](https://github.com/kedacore/keda/issues/8555)) and opened the fix ([#8562](https://github.com/kedacore/keda/pull/8562)) |
-| [**Prometheus**](https://github.com/prometheus/prometheus) · CNCF | Opened fix for **OpenMetrics `UNIT` metadata leaking** into subsequent metric families ([issue #21062](https://github.com/prometheus/prometheus/issues/21062) · [PR #21063](https://github.com/prometheus/prometheus/pull/21063)) |
-| [**dc-lab-sim**](https://github.com/Seanbo5386/dc-lab-sim) | Opened fix so terminal tab completion appends `/` to directory paths ([issue #95](https://github.com/Seanbo5386/dc-lab-sim/issues/95) · [PR #96](https://github.com/Seanbo5386/dc-lab-sim/pull/96)) |
+| 🧩 Project | PR | Issue | Contribution |
+| :--- | :--- | :--- | :--- |
+| [**KEDA**](https://github.com/kedacore/keda) · CNCF | [#8562](https://github.com/kedacore/keda/pull/8562) | [#8555](https://github.com/kedacore/keda/issues/8555) | Reported and fixed **query-string API key exposure** in the `metrics-api` scaler's logs and Events |
+| [**Prometheus**](https://github.com/prometheus/prometheus) · CNCF | [#21063](https://github.com/prometheus/prometheus/pull/21063) | [#21062](https://github.com/prometheus/prometheus/issues/21062) | Fix for **OpenMetrics `UNIT` metadata leaking** into subsequent metric families |
+| [**dc-lab-sim**](https://github.com/Seanbo5386/dc-lab-sim) | [#96](https://github.com/Seanbo5386/dc-lab-sim/pull/96) | [#95](https://github.com/Seanbo5386/dc-lab-sim/issues/95) | Fix so terminal tab completion appends `/` to directory paths |
 
-**Also filed:** [k3s #15229](https://github.com/k3s-io/k3s/issues/15229) (advisory AI-assisted PR review) · [OpenRiti #5927](https://github.com/openriti-platform/openriti/issues/5927) (remote-access docs)
+### 🚫 Closed Without Merge
+
+| 🧩 Project | PR | Contribution | Note |
+| :--- | :--- | :--- | :--- |
+| [**KEDA**](https://github.com/kedacore/keda) · CNCF | [#8540](https://github.com/kedacore/keda/pull/8540) | Scalers: preserve `=` characters in map parameter values | Closed — PR opened before assignment |
+| [**KEDA**](https://github.com/kedacore/keda) · CNCF | [#7410](https://github.com/kedacore/keda/pull/7410) | Added PR checkbox format validation to CI workflow | Closed without merge |
+| [**KEDA**](https://github.com/kedacore/keda) · CNCF | [#7409](https://github.com/kedacore/keda/pull/7409) | Validation for empty credentials in Azure `ChainedTokenCredential` | Auto-closed for inactivity |
+| [**KEDA**](https://github.com/kedacore/keda) · CNCF | [#7395](https://github.com/kedacore/keda/pull/7395) | Earlier attempt at lazy `golangci-lint` check (same change as [#7396](https://github.com/kedacore/keda/pull/7396)) | Closed without merge |
+| [**KEDA**](https://github.com/kedacore/keda) · CNCF | [#7393](https://github.com/kedacore/keda/pull/7393) | Earlier attempt at `circl` bump for CVE-2025-8556 (same change as [#7394](https://github.com/kedacore/keda/pull/7394)) | Closed without merge |
+| [**KEDA**](https://github.com/kedacore/keda) · CNCF | [#7392](https://github.com/kedacore/keda/pull/7392) | Earlier attempt at `circl` bump for CVE-2025-8556 (same change as [#7394](https://github.com/kedacore/keda/pull/7394)) | Closed without merge |
+| [**Prometheus**](https://github.com/prometheus/prometheus) · CNCF | [#17853](https://github.com/prometheus/prometheus/pull/17853) | Earlier attempt at `react-router` bump for CVE-2026-21884 (same change as [#17854](https://github.com/prometheus/prometheus/pull/17854)) | Closed without merge |
+| [**langchaingo**](https://github.com/tmc/langchaingo) | [#1467](https://github.com/tmc/langchaingo/pull/1467) | `go.mod` updates for CVE-2025-67818, CVE-2025-47914, and others | Closed without merge |
+| [**DevStats**](https://github.com/cncf/devstatscode) · CNCF | [#35](https://github.com/cncf/devstatscode/pull/35) | Bumped `oauth2` to v0.20.0 for CVE-2025-22868 | Closed without merge |
+
+### 🐛 Issues Filed
+
+| 🧩 Project | Issue | Summary | Status |
+| :--- | :--- | :--- | :--- |
+| [**KEDA**](https://github.com/kedacore/keda) · CNCF | [#8555](https://github.com/kedacore/keda/issues/8555) | `metrics-api`: query-parameter API key exposed in operator logs and Events when a request fails | Open |
+| [**Prometheus**](https://github.com/prometheus/prometheus) · CNCF | [#21062](https://github.com/prometheus/prometheus/issues/21062) | `textparse`: OpenMetrics `UNIT` leaks into subsequent metric families | Open |
+| [**dc-lab-sim**](https://github.com/Seanbo5386/dc-lab-sim) | [#95](https://github.com/Seanbo5386/dc-lab-sim/issues/95) | Tab completion appends a space instead of `/` to directory paths | Open |
+| [**k3s**](https://github.com/k3s-io/k3s) · CNCF | [#15229](https://github.com/k3s-io/k3s/issues/15229) | Feature request: enable CodeRabbit for advisory AI-assisted PR review | Open |
+| [**OpenRiti**](https://github.com/openriti-platform/openriti) | [#5927](https://github.com/openriti-platform/openriti/issues/5927) | Docs: add steps to access an OpenRiti installation from another machine | Open |
 
 ---
 

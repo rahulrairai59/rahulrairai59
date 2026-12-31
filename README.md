@@ -110,18 +110,11 @@ I'm a **Lead Infrastructure Engineer** based in **Dallas, TX**, focused on Kuber
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rahulrairai59&theme=tokyonight" width="100%" alt="Rahul's contribution overview"/>
 
-<img src="https://streak-stats.demolab.com/?user=rahulrairai59&theme=tokyonight&hide_border=true" width="70%" alt="Rahul's GitHub streak"/>
-
 </div>
 
 ---
 
-## 🤝 Let's Connect
-
 <div align="center">
-
-I'm always happy to chat about **Kubernetes**, **Go**, **open source**, or all things **infrastructure**.
-Reach out on [LinkedIn](https://www.linkedin.com/in/rahulrairai59) or drop me an [email](mailto:rahul.cncf@gmail.com).
 
 ⭐️ Thanks for stopping by — happy building!
 

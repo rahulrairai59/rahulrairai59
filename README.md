@@ -5,12 +5,10 @@
 
 **Turning complex infrastructure into reliable, automated platforms.**
 
-🏆 Golden Kubestronaut · 📜 20 active certifications · ☁️ CNCF open-source contributor · 🚀 4 AI/infra projects shipped in 2026
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahulrairai59)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahul.cncf@gmail.com)
 [![CertDirectory](https://img.shields.io/badge/CertDirectory-Verified_Credentials-326CE5?style=for-the-badge&logo=credly&logoColor=white)](https://certdirectory.io/profile/rahul-rai)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahulrairai59)
+[![CNCF ContribCard](https://img.shields.io/badge/CNCF-ContribCard-326CE5?style=for-the-badge&logo=cncf&logoColor=white)](https://contribcard.cncf.io/rahulrairai59)
 
 </div>
 
@@ -18,13 +16,12 @@
 
 ## 👋 About Me
 
-I'm a **Lead Infrastructure Engineer** based in **Dallas, TX**, turning complex infrastructure into reliable, automated platforms.
+I'm a **Lead Infrastructure Engineer** based in **Dallas, TX**, focused on Kubernetes, Go, and platform engineering.
 
 - 🏆 **Golden Kubestronaut** & **Kubestronaut** — 13 new certifications in 2026, 20 active credentials
-- 🔭 **CNCF open-source contributor** — merged fixes in **KEDA**, **k3s**, and **Prometheus** (all PRs and issues in the [Open Source Contributions](#-open-source-contributions) table below)
-- 🛠️ **Currently building** — KubeReel Studio (AI video agent for Kubernetes), Run:ai Lab Simulator, and ML/agent tooling for stock research
+- 🔭 **CNCF open-source contributor** — fixes merged in **KEDA**, **k3s**, and **Prometheus** (see [Open Source Contributions](#-open-source-contributions))
 - 🌱 **Focus** — Kubernetes, Go, platform engineering, observability, and AI agents
-- 💬 **Ask me about** — Linux, KVM, VMware, Apache CloudStack, GitHub Actions, Ansible, Puppet, Go, Kubernetes, and cloud-native technologies
+- 💬 **Ask me about** — Linux, KVM, VMware, Apache CloudStack, GitHub Actions, Ansible, Puppet, Go, and Kubernetes
 
 ---
 
@@ -73,36 +70,25 @@ I'm a **Lead Infrastructure Engineer** based in **Dallas, TX**, turning complex 
 
 </div>
 
-<div align="center">
-  <a href="https://certdirectory.io/profile/rahul-rai?utm_source=github&utm_medium=readme">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/rahul-rai.svg?style=card&theme=dark">
-      <img alt="Rahul Rai on CertDirectory" src="https://certdirectory.io/badge/rahul-rai.svg?style=card">
-    </picture>
-  </a>
-</div>
-
----
-
 ## 🌟 Open Source Contributions
 
-**8 pull requests (5 merged) · 5 issues filed** — across KEDA, k3s, Prometheus, dc-lab-sim, and OpenRiti.
+**8 pull requests (5 merged) · 5 issues filed** — across CNCF projects KEDA, k3s, Prometheus, and OpenRiti, plus dc-lab-sim.
 
-| 🧩 Project | Type | Link | Contribution | Status |
-| :--- | :--- | :--- | :--- | :--- |
-| [**KEDA**](https://github.com/kedacore/keda) · CNCF | PR | [#8562](https://github.com/kedacore/keda/pull/8562) | Metrics API Scaler: strip query string from HTTP request errors | Open |
-| [**KEDA**](https://github.com/kedacore/keda) · CNCF | Issue | [#8555](https://github.com/kedacore/keda/issues/8555) | `metrics-api`: query-parameter API key exposed in operator logs and Events when a request fails | Open |
-| [**Prometheus**](https://github.com/prometheus/prometheus) · CNCF | PR | [#21063](https://github.com/prometheus/prometheus/pull/21063) | `textparse`: reset OpenMetrics `UNIT` for each metric family | Open |
-| [**Prometheus**](https://github.com/prometheus/prometheus) · CNCF | Issue | [#21062](https://github.com/prometheus/prometheus/issues/21062) | `textparse`: OpenMetrics `UNIT` leaks into subsequent metric families | Open |
-| [**k3s**](https://github.com/k3s-io/k3s) · CNCF | Issue | [#15229](https://github.com/k3s-io/k3s/issues/15229) | Feature request: enable CodeRabbit for advisory AI-assisted PR review | Open |
-| [**dc-lab-sim**](https://github.com/Seanbo5386/dc-lab-sim) | PR | [#96](https://github.com/Seanbo5386/dc-lab-sim/pull/96) | Fix: terminal tab completion appends `/` to directory paths | Open |
-| [**dc-lab-sim**](https://github.com/Seanbo5386/dc-lab-sim) | Issue | [#95](https://github.com/Seanbo5386/dc-lab-sim/issues/95) | Tab completion appends a space instead of `/` to directory paths | Open |
-| [**OpenRiti**](https://github.com/openriti-platform/openriti) | Issue | [#5927](https://github.com/openriti-platform/openriti/issues/5927) | Docs: add steps to access an OpenRiti installation from another machine | Open |
-| [**Prometheus**](https://github.com/prometheus/prometheus) · CNCF | PR | [#17854](https://github.com/prometheus/prometheus/pull/17854) | Build fix: updated `react-router` to v7.12.0 for CVE-2026-21884 | Merged |
-| [**KEDA**](https://github.com/kedacore/keda) · CNCF | PR | [#7408](https://github.com/kedacore/keda/pull/7408) | Fixed filename typos in `pkg/util` | Merged |
-| [**k3s**](https://github.com/k3s-io/k3s) · CNCF | PR | [#13473](https://github.com/k3s-io/k3s/pull/13473) | Security fix: bumped `docker/docker` to v25.0.13 for CVE-2025-54410 | Merged |
-| [**KEDA**](https://github.com/kedacore/keda) · CNCF | PR | [#7396](https://github.com/kedacore/keda/pull/7396) | Made the `golangci-lint` check lazy so unrelated targets stop failing | Merged |
-| [**KEDA**](https://github.com/kedacore/keda) · CNCF | PR | [#7394](https://github.com/kedacore/keda/pull/7394) | Bumped `circl` to v1.6.1 to fix CVE-2025-8556 | Merged |
+| Project | Ref | Contribution | Status |
+| :--- | :--- | :--- | :--- |
+| [**KEDA**](https://github.com/kedacore/keda) | [PR #8562](https://github.com/kedacore/keda/pull/8562) | Metrics API Scaler: strip query string from HTTP request errors | Open |
+| [**KEDA**](https://github.com/kedacore/keda) | [Issue #8555](https://github.com/kedacore/keda/issues/8555) | `metrics-api`: query-parameter API key exposed in operator logs and Events when a request fails | Open |
+| [**Prometheus**](https://github.com/prometheus/prometheus) | [PR #21063](https://github.com/prometheus/prometheus/pull/21063) | `textparse`: reset OpenMetrics `UNIT` for each metric family | Open |
+| [**Prometheus**](https://github.com/prometheus/prometheus) | [Issue #21062](https://github.com/prometheus/prometheus/issues/21062) | `textparse`: OpenMetrics `UNIT` leaks into subsequent metric families | Open |
+| [**k3s**](https://github.com/k3s-io/k3s) | [Issue #15229](https://github.com/k3s-io/k3s/issues/15229) | Feature request: enable CodeRabbit for advisory AI-assisted PR review | Open |
+| [**dc-lab-sim**](https://github.com/Seanbo5386/dc-lab-sim) | [PR #96](https://github.com/Seanbo5386/dc-lab-sim/pull/96) | Fix: terminal tab completion appends `/` to directory paths | Open |
+| [**dc-lab-sim**](https://github.com/Seanbo5386/dc-lab-sim) | [Issue #95](https://github.com/Seanbo5386/dc-lab-sim/issues/95) | Tab completion appends a space instead of `/` to directory paths | Open |
+| [**OpenRiti**](https://github.com/openriti-platform/openriti) | [Issue #5927](https://github.com/openriti-platform/openriti/issues/5927) | Docs: add steps to access an OpenRiti installation from another machine | Open |
+| [**Prometheus**](https://github.com/prometheus/prometheus) | [PR #17854](https://github.com/prometheus/prometheus/pull/17854) | Build fix: updated `react-router` to v7.12.0 for CVE-2026-21884 | Merged |
+| [**KEDA**](https://github.com/kedacore/keda) | [PR #7408](https://github.com/kedacore/keda/pull/7408) | Fixed filename typos in `pkg/util` | Merged |
+| [**k3s**](https://github.com/k3s-io/k3s) | [PR #13473](https://github.com/k3s-io/k3s/pull/13473) | Security fix: bumped `docker/docker` to v25.0.13 for CVE-2025-54410 | Merged |
+| [**KEDA**](https://github.com/kedacore/keda) | [PR #7396](https://github.com/kedacore/keda/pull/7396) | Made the `golangci-lint` check lazy so unrelated targets stop failing | Merged |
+| [**KEDA**](https://github.com/kedacore/keda) | [PR #7394](https://github.com/kedacore/keda/pull/7394) | Bumped `circl` to v1.6.1 to fix CVE-2025-8556 | Merged |
 
 ---
 
@@ -136,11 +122,6 @@ I'm a **Lead Infrastructure Engineer** based in **Dallas, TX**, turning complex 
 
 I'm always happy to chat about **Kubernetes**, **Go**, **open source**, or all things **infrastructure**.
 Reach out on [LinkedIn](https://www.linkedin.com/in/rahulrairai59) or drop me an [email](mailto:rahul.cncf@gmail.com).
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahulrairai59)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahul.cncf@gmail.com)
-[![CertDirectory](https://img.shields.io/badge/CertDirectory-Verified_Credentials-326CE5?style=for-the-badge&logo=credly&logoColor=white)](https://certdirectory.io/profile/rahul-rai)
-[![CNCF ContribCard](https://img.shields.io/badge/CNCF-ContribCard-326CE5?style=for-the-badge&logo=cncf&logoColor=white)](https://contribcard.cncf.io/rahulrairai59)
 
 ⭐️ Thanks for stopping by — happy building!
 
